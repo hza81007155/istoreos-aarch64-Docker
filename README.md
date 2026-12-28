@@ -5,8 +5,8 @@
 ## 最新版本
 
 - 最新的 iStoreOS 镜像 URL:
-  https://fw.koolcenter.com/iStoreOS/r6s/istoreos-25.12.6-2026112721-r6s-squashfs.img.gz
-- 更新日期: 2026112721
+  https://fw.koolcenter.com/iStoreOS/r6s/istoreos-25.12.7-2026122401-r6s-squashfs.img.gz
+- 更新日期: 2026122401
 
 ## Docker 镜像
 
@@ -14,7 +14,7 @@ Docker Hub: https://hub.docker.com/r/hza800755/istoreos-aarch64
 
 可用标签:
 - `latest`: 始终指向最新版本
-- `2026112721`: 特定版本的时间戳
+- `2026122401`: 特定版本的时间戳
 
 ## Releases 同步更新 可用于 pve-lxc容器
 
